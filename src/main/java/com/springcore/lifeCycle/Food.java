@@ -20,6 +20,8 @@ public class Food {
 	public String toString() {
 		return "Food [price=" + price + "]";
 	}
+	
+	// Using init and destroy in config.xml
 	public void start() {
 		System.out.println("Start Eating");
 	}
