@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+	xmlns:context="http://www.springframework.org/schema/context" 
+	xmlns:p="http://www.springframework.org/schema/p"
+	xmlns:c="http://www.springframework.org/schema/c"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans
+	http://www.springframework.org/schema/beans/spring-beans.xsd
+	http://www.springframework.org/schema/context
+	http://www.springframework.org/schema/context/spring-context.xsd">
+	
+	<!--	<bean class="com.springcore.ci.Certi" name="cref" c:name="Java devloper Certificate" >
+	</bean>-->
+	<bean class="com.springcore.ci.Certi" name = "cref">
+		<constructor-arg>
+			<value>Java devloper Certificate</value>
+		</constructor-arg>
+	</bean>
+	
+	<!-- Best Method
+	<bean class="com.springcore.ci.Person" name="person" 
+	c:_0="1" 
+	c:_1="Aviral Singh" 
+	c:_2-ref="cref">
+	</bean>
+	-->
+	
+<!-- Method 1	-->
+	<bean class="com.springcore.ci.Person" name="person">
+		<constructor-arg value="1" index="0"/>
+		<constructor-arg value="Aviral Singh" index="1"/>
+		<constructor-arg ref="cref" index="2"/>
+		<constructor-arg  index="3">	
+			<list>
+				<value>Lucknow</value>
+				<value>Kanpur</value>
+				<value>Jhasi</value>
+			</list>
+		</constructor-arg>
+	</bean>
+	
+	<bean class="com.springcore.ci.Addition" name="addtwoint">
+		<constructor-arg index="0" type="int" value="5" />
+		<constructor-arg index="1" type="int" value="7" />
+	</bean>
+	
+	<bean class="com.springcore.ci.Addition" name="addtwodoub">
+		<constructor-arg index="0" type="double" value="5" />
+		<constructor-arg index="1" type="double" value="7" />
+	</bean>
+	
+	<bean class="com.springcore.ci.Addition" name="addtwostr">
+		<constructor-arg index="0" value="5" />
+		<constructor-arg index="1" value="7" />
+	</bean>
+	
+	
+</beans>
