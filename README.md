@@ -75,3 +75,10 @@ src/
 
 pom.xml                            # Maven project and dependency configuration
 ```
+## Author
+
+- **Aviral Singh** — [@avrlx](https://github.com/avrlx)
+
+## License
+
+Copyright © 2026 Aviral Singh (`avrlx`). All rights reserved.
